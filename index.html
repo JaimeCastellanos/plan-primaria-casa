@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Plan de primaria en casa + validación (Colombia) · 1º a 5º</title>
 <style>
-  :root{ --acc:#2e7d32; --acc2:#1b5e20; --bg:#f6faf6; --card:#fff; --line:#d9e6d9; --warn:#b26a00; --warnbg:#fff8e1; }
+  :root{ --acc:#2e7d32; --acc2:#1b5e20; --bg:#f6faf6; --card:#fff; --line:#d9e6d9; --warn:#b26a00; --warnbg:#fff8e1; --tip:#1565c0; --tipbg:#e8f1fb;}
   *{box-sizing:border-box}
   body{font-family:'Segoe UI',Arial,Helvetica,sans-serif;max-width:1000px;margin:0 auto;padding:24px 16px;color:#1b2b1b;background:var(--bg);line-height:1.6}
   h1{color:var(--acc2);margin:0 0 4px}
@@ -17,12 +17,14 @@
   .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:14px 0;box-shadow:0 1px 3px rgba(0,0,0,.04)}
   .warn{background:var(--warnbg);border:1px solid #ffe0a3;border-left:5px solid var(--warn);border-radius:8px;padding:12px 14px;margin:14px 0;color:#5a3d00}
   .warn b{color:var(--warn)}
+  .tip{background:var(--tipbg);border:1px solid #bcd8f5;border-left:5px solid var(--tip);border-radius:8px;padding:12px 14px;margin:14px 0;color:#0d3c66}
+  .tip b{color:var(--tip)}
   table{border-collapse:collapse;width:100%;margin:10px 0;background:#fff}
-  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;font-size:.96em}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;font-size:.95em}
   th{background:#eaf4ea;color:var(--acc2)}
   .tag{display:inline-block;background:#eaf4ea;color:var(--acc2);border:1px solid var(--line);border-radius:12px;padding:1px 10px;font-size:.8em;margin:2px 3px 2px 0}
   .grade{border-left:5px solid var(--acc);}
-  .grade h3{display:flex;align-items:baseline;gap:10px}
+  .grade h3{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
   .edad{font-size:.75em;color:#6a7a6a;font-weight:normal;background:#eaf4ea;border-radius:10px;padding:1px 8px}
   ul{margin:6px 0 6px 2px;padding-left:20px}
   li{margin:3px 0}
@@ -35,10 +37,10 @@
 <body>
 
 <h1>🎒 Plan de primaria en casa + validación</h1>
-<p class="sub">Colombia · Grados 1º a 5º · habilidades por año, recursos gratis y cómo certificar el estudio oficialmente.</p>
+<p class="sub">Colombia · Grados 1º a 5º · qué aprender, <b>cómo enseñarlo</b> (con evidencia), cronograma semanal, recursos gratis y cómo certificar el estudio.</p>
 
 <div class="warn">
-  <b>Lee esto primero (honestidad):</b> en Colombia la <b>educación en casa no está regulada</b> por ley — no está prohibida ni autorizada de forma expresa (es una "zona gris"), y la Ley 115 parte de que el niño esté <b>vinculado a una institución educativa</b>. Lo que <b>sí</b> existe y es claro es la <b>validación de estudios por grados</b>: un colegio autorizado evalúa y certifica cada grado. Por eso este plan combina <b>el qué aprender en casa</b> con <b>cómo hacerlo contar oficialmente</b>. Antes de decidir, <b>confirma los detalles con la Secretaría de Educación de tu ciudad</b> (los procedimientos y el colegio asignado varían por municipio).
+  <b>Lee esto primero (honestidad):</b> en Colombia la <b>educación en casa no está regulada</b> por ley — no está prohibida ni autorizada de forma expresa (es una "zona gris"), y la Ley 115 parte de que el niño esté <b>vinculado a una institución educativa</b>. Lo que <b>sí</b> existe y es claro es la <b>validación de estudios por grados</b>: un colegio autorizado evalúa y certifica cada grado. Por eso este plan combina <b>el qué aprender</b>, <b>el cómo enseñarlo</b> y <b>cómo hacerlo contar oficialmente</b>. Antes de decidir, <b>confirma los detalles con la Secretaría de Educación de tu ciudad</b> (el procedimiento y el colegio asignado varían por municipio).
 </div>
 
 <div class="card toc">
@@ -46,15 +48,16 @@
   <a href="#legal">1. Cómo certificar/validar (lo legal)</a>
   <a href="#habilidades">2. Habilidades a desarrollar</a>
   <a href="#areas">3. Las 9 áreas obligatorias</a>
-  <a href="#plan">4. Plan año por año (1º–5º)</a>
-  <a href="#recursos">5. Recursos gratis</a>
-  <a href="#prep">6. Preparar la certificación</a>
+  <a href="#metodos">4. Cómo enseñar (métodos con evidencia)</a>
+  <a href="#plan">5. Plan año por año (1º–5º)</a>
+  <a href="#cronograma">6. Cronograma semanal</a>
+  <a href="#recursos">7. Recursos gratis</a>
+  <a href="#prep">8. Preparar la certificación</a>
   <a href="#fuentes">Fuentes</a>
 </div>
 
 <!-- ============ 1. LEGAL ============ -->
 <h2 id="legal">1. Cómo certificar / homologar el estudio (lo legal)</h2>
-
 <div class="card">
 <h3>El panorama en una frase</h3>
 <p>Puedes <b>enseñarle en casa</b>, pero para que cada grado <b>valga oficialmente</b> hay que pasar por la <b>validación de estudios por grados</b>, que aplica un <b>colegio autorizado</b> (oficial o privado). Ese colegio evalúa que el niño domina lo exigido para el grado y <b>certifica</b>; luego reporta esa validación a la Secretaría de Educación.</p>
@@ -62,34 +65,34 @@
 <h3>La norma</h3>
 <ul>
   <li><b>Ley 115 de 1994 (Ley General de Educación):</b> define las áreas obligatorias (Art. 23) y parte de la escolarización en instituciones.</li>
-  <li><b>Decreto 1075 de 2015</b> (Decreto Único del sector educación, que compiló el <b>Decreto 2832 de 2005</b>): regula la <b>validación por grados</b> de la educación básica y media. La validación la hacen establecimientos educativos que <b>cumplen los requisitos legales de funcionamiento</b> (y buen desempeño en pruebas Saber / Examen de Estado), mediante <b>evaluaciones o actividades académicas</b>. Las Secretarías de Educación vigilan y el rector reporta las validaciones.</li>
+  <li><b>Decreto 1075 de 2015</b> (Decreto Único del sector educación, que compiló el <b>Decreto 2832 de 2005</b>): regula la <b>validación por grados</b> de la educación básica y media. La hacen establecimientos que <b>cumplen los requisitos legales de funcionamiento</b>, mediante <b>evaluaciones o actividades académicas</b>. Las Secretarías vigilan y el rector reporta las validaciones.</li>
 </ul>
 <div class="warn">
-  <b>Rigor:</b> el <b>número exacto del artículo</b> del Decreto 1075 cambia entre compilaciones (aparece como 2.3.3.3… o 2.3.3.5…). No me caso con un número aquí; <b>verifícalo</b> en el <a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77913" target="_blank">Gestor Normativo</a> o en SUIN-Juriscol, y sobre todo <b>pregunta en tu Secretaría de Educación</b> por el procedimiento y el colegio habilitado.
+  <b>Rigor:</b> el <b>número exacto del artículo</b> del Decreto 1075 cambia entre compilaciones (2.3.3.3… / 2.3.3.5…). No me caso con un número aquí; <b>verifícalo</b> en el <a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77913" target="_blank">Gestor Normativo</a> y, sobre todo, <b>pregunta en tu Secretaría de Educación</b> por el procedimiento y el colegio habilitado.
 </div>
 
 <h3>La ruta práctica</h3>
-<div class="step"><b>1. Enseña en casa siguiendo el currículo oficial</b> — los <b>DBA del MEN</b> (sección 4) te dicen qué debe saber el niño en cada grado. Así no improvisas: cubres lo que luego le van a evaluar.</div>
-<div class="step"><b>2. Guarda evidencias</b> — un <b>portafolio</b> por grado (cuadernos, trabajos, proyectos, lecturas). Sirve de respaldo y para el seguimiento.</div>
-<div class="step"><b>3. Vincúlate a un colegio que ofrezca "educación en casa" o validación</b> — hay colegios (oficiales y privados) que acompañan la educación en familia y <b>validan por grado</b>. En Bogotá, la Dirección Local de Educación suele asignar el colegio para la valoración (confírmalo).</div>
-<div class="step"><b>4. Presenta la validación del grado</b> — el colegio aplica las evaluaciones/actividades; si el niño demuestra los aprendizajes, <b>certifica el grado</b> y lo reporta a la Secretaría.</div>
-<div class="step"><b>5. Repite cada año</b> — grado por grado hasta 5º, y luego continúas con bachillerato (ahí hay otras vías, incluido el examen del ICFES para mayores de 18).</div>
-<p class="muted">Nota: estudios hechos en el exterior (países del Convenio Andrés Bello) se reconocen presentando los certificados aprobados por el Ministerio respectivo y autenticados por el cónsul de Colombia.</p>
+<div class="step"><b>1. Enseña en casa siguiendo el currículo oficial</b> — los <b>DBA del MEN</b> (sección 5) dicen qué debe saber el niño en cada grado. Es tu "temario": cubres justo lo que luego le evaluarán.</div>
+<div class="step"><b>2. Guarda evidencias</b> — un <b>portafolio</b> por grado (cuadernos, trabajos, proyectos, lecturas).</div>
+<div class="step"><b>3. Vincúlate a un colegio que ofrezca "educación en casa" o validación</b> — hay colegios (oficiales y privados) que acompañan la educación en familia y <b>validan por grado</b>. En Bogotá, la Dirección Local de Educación suele asignar el colegio (confírmalo).</div>
+<div class="step"><b>4. Presenta la validación del grado</b> — el colegio aplica las evaluaciones; si el niño demuestra los aprendizajes, <b>certifica el grado</b> y lo reporta.</div>
+<div class="step"><b>5. Repite cada año</b> — grado por grado hasta 5º, y luego bachillerato (otras vías, incluido el examen ICFES para mayores de 18).</div>
+<p class="muted">Estudios del exterior (países del Convenio Andrés Bello): se reconocen presentando los certificados aprobados por el Ministerio respectivo y autenticados por el cónsul de Colombia.</p>
 </div>
 
 <!-- ============ 2. HABILIDADES ============ -->
 <h2 id="habilidades">2. Las habilidades que debemos desarrollarle</h2>
-<p>Más allá de las materias, la primaria construye <b>cimientos</b>. Estas son las habilidades transversales a cultivar en todos los grados — son las que, bien hechas, hacen que validar sea fácil:</p>
+<p>Más allá de las materias, la primaria construye <b>cimientos</b>. Estas son las habilidades transversales a cultivar en todos los grados:</p>
 <div class="card">
 <table>
   <tr><th>Habilidad</th><th>Qué significa y cómo se ve</th></tr>
-  <tr><td>📖 <b>Lectura y comprensión</b></td><td>De decodificar letras (1º) a leer con fluidez y <b>entender e inferir</b> (5º). Es la habilidad #1: casi todo lo demás depende de ella. Leer a diario.</td></tr>
-  <tr><td>✍️ <b>Escritura</b></td><td>De escribir su nombre a <b>producir textos</b> (narrar, describir, argumentar) con orden y ortografía.</td></tr>
+  <tr><td>📖 <b>Lectura y comprensión</b></td><td>De decodificar letras (1º) a leer con fluidez y <b>entender e inferir</b> (5º). Es la habilidad #1: casi todo depende de ella. Leer a diario.</td></tr>
+  <tr><td>✍️ <b>Escritura</b></td><td>De la grafomotricidad y escribir su nombre, a <b>producir textos</b> (narrar, describir, argumentar) con orden y ortografía.</td></tr>
   <tr><td>🔢 <b>Pensamiento matemático</b></td><td>Número y operaciones, pero sobre todo <b>resolver problemas</b> y razonar, no solo memorizar.</td></tr>
   <tr><td>🔬 <b>Pensamiento científico</b></td><td>Observar, preguntar, plantear hipótesis, comprobar. Curiosidad por el mundo natural.</td></tr>
   <tr><td>🧠 <b>Hábitos y autonomía</b></td><td>Rutina de estudio, concentración, seguir instrucciones, <b>aprender a aprender</b>, autorregularse.</td></tr>
   <tr><td>❤️ <b>Socioemocional</b></td><td>Manejo de emociones, empatía, trabajo con otros, frustración y persistencia. Clave en educación en casa (que no se aísle).</td></tr>
-  <tr><td>🗣️ <b>Comunicación y oralidad</b></td><td>Expresar ideas, exponer, escuchar, preguntar. Se prepara para sustentar en la validación.</td></tr>
+  <tr><td>🗣️ <b>Comunicación y oralidad</b></td><td>Expresar ideas, exponer, escuchar, preguntar. Prepara para sustentar en la validación.</td></tr>
   <tr><td>🌎 <b>Inglés</b></td><td>Exposición temprana y constante; a esta edad se absorbe con naturalidad.</td></tr>
   <tr><td>🎨 <b>Creatividad y motricidad</b></td><td>Arte, música, movimiento, juego. No son "relleno": sostienen la atención y el desarrollo.</td></tr>
   <tr><td>🏛️ <b>Ciudadanía y valores</b></td><td>Normas, convivencia, respeto, identidad y pertenencia (familia, país).</td></tr>
@@ -98,7 +101,7 @@
 
 <!-- ============ 3. AREAS ============ -->
 <h2 id="areas">3. Las 9 áreas obligatorias (Ley 115, Art. 23)</h2>
-<p>El currículo oficial debe cubrir estos <b>nueve grupos de áreas</b> (mínimo el 80% del plan de estudios). Tu plan en casa debe tocarlas todas:</p>
+<p>El currículo debe cubrir estos <b>nueve grupos de áreas</b> (mínimo el 80% del plan de estudios):</p>
 <div class="card">
 <table>
   <tr><th>#</th><th>Área</th></tr>
@@ -115,29 +118,69 @@
 <p class="muted">Lista estándar del Art. 23 (desarrollada por el Decreto 1860 de 1994, art. 34). Confirma el texto vigente en el normograma del MEN.</p>
 </div>
 
-<!-- ============ 4. PLAN AÑO POR AÑO ============ -->
-<h2 id="plan">4. Plan año por año (1º a 5º)</h2>
-<p>Los hitos de cada grado están <b>alineados a los DBA del MEN</b> (Derechos Básicos de Aprendizaje). Para la <b>lista exacta y oficial por grado</b>, descarga los DBA de cada área en <a href="https://colombiaaprende.edu.co/contenidos/coleccion/derechos-basicos-de-aprendizaje" target="_blank">Colombia Aprende</a>. Aquí va el resumen práctico:</p>
+<!-- ============ 4. METODOS ============ -->
+<h2 id="metodos">4. Cómo enseñar: métodos con evidencia</h2>
+<p>Esta es la parte que convierte el plan de <b>"lista de temas"</b> en un plan que de verdad funciona. No basta saber <i>qué</i> enseñar; importa <i>cómo</i> enseñarlo y <i>cómo se fija</i> en la memoria. Todo lo de abajo está respaldado por investigación educativa (fuentes al final).</p>
+
+<div class="card">
+<h3>📖 Lectura — "ciencia de la lectura" (fónica sistemática)</h3>
+<p>Enseña las correspondencias <b>letra–sonido en orden explícito y secuenciado</b> (no "cuando aparezcan"). Trabaja los <b>5 pilares</b>: conciencia fonémica → fónica sistemática → fluidez → vocabulario → comprensión.</p>
+<div class="warn"><b>Matiz honesto:</b> el debate "fónica vs. lectura balanceada" no está 100% cerrado en la academia, pero el <b>peso de la evidencia y la política pública</b> favorecen la <b>fónica sistemática explícita</b>, sobre todo para quien le cuesta leer.</div>
+</div>
+
+<div class="card">
+<h3>🔢 Matemáticas — Concreto → Pictórico → Abstracto (CPA / método Singapur)</h3>
+<p>Cada tema nuevo pasa por tres etapas: <b>objetos reales</b> (fichas, regletas, bloques, botones) → <b>dibujo o modelo de barras</b> → <b>símbolos</b> (números y operaciones). Y <b>enfoque de dominio (mastery)</b>: no avanzar al siguiente tema hasta consolidar el actual.</p>
+<p class="muted">Es gratis y casero. Khan Academy encaja bien porque permite avanzar por dominio.</p>
+</div>
+
+<div class="tip">
+<b>🧲 Lo de mayor impacto y costo cero — cómo se FIJA en la memoria:</b>
+<ul>
+  <li><b>Práctica de recuperación (retrieval):</b> en vez de releer, hazle <b>mini-preguntas de memoria</b> frecuentes ("¿qué vimos ayer?", 5 preguntas rápidas). Recordar activamente es lo que consolida.</li>
+  <li><b>Repaso espaciado:</b> repasa un tema <b>repartido en el tiempo</b> (hoy, en 3 días, en 2 semanas), no todo junto.</li>
+  <li><b>Ojo:</b> estas técnicas <b>"se sienten" menos efectivas</b> de lo que son (cuestan más que releer). No las abandones por eso: ahí está justo el aprendizaje.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>💬 Retroalimentación que sirve</h3>
+<p>Da feedback <b>correctivo y específico sobre la tarea</b> ("aquí el valor posicional está cambiado: el 3 vale 30, no 3") en lugar de elogio vacío ("¡muy bien!"), que es el <b>menos efectivo</b>. El feedback concreto es una de las palancas más grandes cuando un padre o madre enseña.</p>
+</div>
+
+<div class="card">
+<h3>🧩 Juego guiado (sobre todo 1º–2º)</h3>
+<p>A los 6–7 años, el <b>"juego guiado"</b> (juego con un objetivo de aprendizaje puesto por el adulto) enseña lectoescritura y números <b>tan bien como la instrucción directa</b>, y mejor en numeración. No "academices" de más tan temprano: aprender jugando también es aprender en serio.</p>
+</div>
+
+<div class="card">
+<h3>🛠️ Proyectos bien hechos</h3>
+<p>Los proyectos motivan, pero funcionan cuando están <b>anclados a objetivos DBA concretos</b> y llevan <b>evaluación formativa</b> (ir corrigiendo en el camino), no como proyectos "sueltos". Lo que más mueve la aguja dentro de un proyecto es la retroalimentación y la evaluación formativa.</p>
+</div>
+
+<!-- ============ 5. PLAN AÑO POR AÑO ============ -->
+<h2 id="plan">5. Plan año por año (1º a 5º)</h2>
+<p>Los hitos de cada grado están <b>alineados a los DBA del MEN</b>. Para la <b>lista exacta y oficial por grado</b>, descarga los DBA de cada área en <a href="https://colombiaaprende.edu.co/contenidos/coleccion/derechos-basicos-de-aprendizaje" target="_blank">Colombia Aprende</a>. Aplica los métodos de la sección 4 a cada tema.</p>
 
 <div class="card grade">
 <h3>1º <span class="edad">~6 años</span></h3>
 <ul>
-  <li><b>Lenguaje:</b> conciencia fonológica; leer y escribir palabras y frases cortas; su nombre; comprender textos muy cortos; narrar oralmente.</li>
-  <li><b>Matemáticas:</b> números hasta 99–100; contar, comparar y ordenar; <b>sumas y restas sencillas</b>; figuras básicas; patrones y secuencias.</li>
-  <li><b>Ciencias naturales:</b> seres vivos y no vivos; partes del cuerpo y los sentidos; cuidado del entorno.</li>
-  <li><b>Sociales:</b> familia y roles; normas; mi casa y mi barrio; nociones de tiempo (antes/después); símbolos patrios.</li>
-  <li><b>Inglés:</b> saludos, colores, números, animales (vocabulario oral).</li>
+  <li><b>Lenguaje:</b> conciencia fonémica y <b>fónica sistemática</b>; leer y escribir palabras y frases cortas; <b>grafomotricidad</b> (trazo, escribir a mano su nombre); comprender textos muy cortos; narrar oralmente.</li>
+  <li><b>Matemáticas (CPA):</b> números hasta 99–100; contar, comparar y ordenar; <b>sumas y restas sencillas</b> con objetos; figuras básicas; patrones.</li>
+  <li><b>Ciencias naturales:</b> seres vivos y no vivos; cuerpo y sentidos; cuidado del entorno.</li>
+  <li><b>Sociales:</b> familia y roles; normas; mi casa y mi barrio; antes/después; símbolos patrios.</li>
+  <li><b>Inglés:</b> saludos, colores, números, animales (oral, con juego/canciones).</li>
 </ul>
-<p class="muted">Foco del año: <b>lectoescritura inicial</b> y <b>rutina de estudio</b>. Si esto queda sólido, el resto fluye.</p>
+<p class="muted">Foco del año: <b>lectoescritura inicial</b> + <b>rutina</b>, con mucho <b>juego guiado</b>. Si esto queda sólido, el resto fluye.</p>
 </div>
 
 <div class="card grade">
 <h3>2º <span class="edad">~7 años</span></h3>
 <ul>
-  <li><b>Lenguaje:</b> lectura más fluida; comprensión literal e inferencial básica; escribir textos cortos (descripción, narración); mayúscula, punto, ortografía básica.</li>
-  <li><b>Matemáticas:</b> números hasta 1.000; <b>valor posicional</b>; sumas y restas <b>llevando/prestando</b>; inicio de <b>multiplicación</b> (tablas 2, 5, 10); medir longitud y tiempo.</li>
+  <li><b>Lenguaje:</b> <b>fluidez lectora</b> (lectura repetida y en voz alta diaria); comprensión literal e inferencial básica; escribir textos cortos; mayúscula, punto, ortografía básica.</li>
+  <li><b>Matemáticas (CPA):</b> números hasta 1.000; <b>valor posicional</b>; sumas y restas <b>llevando/prestando</b>; inicio de <b>multiplicación</b> (tablas 2, 5, 10); medir longitud y tiempo.</li>
   <li><b>Ciencias naturales:</b> ciclo de vida; plantas y animales; estados de la materia; hábitos saludables.</li>
-  <li><b>Sociales:</b> la comunidad y el municipio; oficios; paisajes; líneas de tiempo simples.</li>
+  <li><b>Sociales:</b> comunidad y municipio; oficios; paisajes; líneas de tiempo simples.</li>
   <li><b>Inglés:</b> familia, cuerpo, comida; frases simples.</li>
 </ul>
 </div>
@@ -145,10 +188,10 @@
 <div class="card grade">
 <h3>3º <span class="edad">~8 años</span></h3>
 <ul>
-  <li><b>Lenguaje:</b> fluidez lectora; comprensión inferencial; escribir <b>párrafos</b>; tipos de texto (cuento, carta, instructivo); ampliar vocabulario.</li>
-  <li><b>Matemáticas:</b> números hasta 10.000; <b>multiplicación completa</b> y <b>división sencilla</b>; <b>fracciones básicas</b>; perímetro; leer gráficas simples.</li>
+  <li><b>Lenguaje:</b> fluidez consolidada; comprensión inferencial; escribir <b>párrafos</b>; tipos de texto (cuento, carta, instructivo); ampliar vocabulario.</li>
+  <li><b>Matemáticas (CPA):</b> números hasta 10.000; <b>multiplicación completa</b> y <b>división sencilla</b>; <b>fracciones básicas</b> (con material); perímetro; leer gráficas.</li>
   <li><b>Ciencias naturales:</b> ecosistemas; fuerzas y movimiento; sistema solar (intro); cuerpo humano.</li>
-  <li><b>Sociales:</b> el departamento y la región; geografía de Colombia; historia local; derechos y deberes.</li>
+  <li><b>Sociales:</b> departamento y región; geografía de Colombia; historia local; derechos y deberes.</li>
   <li><b>Inglés:</b> rutinas, verbos comunes, oraciones cortas.</li>
 </ul>
 </div>
@@ -157,9 +200,9 @@
 <h3>4º <span class="edad">~9 años</span></h3>
 <ul>
   <li><b>Lenguaje:</b> comprensión crítica; <b>resumen</b> y exposición oral; textos argumentativos simples; gramática (sustantivo, verbo, adjetivo).</li>
-  <li><b>Matemáticas:</b> operaciones con números grandes; <b>fracciones</b> (sumar/restar, equivalentes); <b>decimales</b> (intro); ángulos y áreas; estadística básica.</li>
+  <li><b>Matemáticas (CPA):</b> operaciones con números grandes; <b>fracciones</b> (sumar/restar, equivalentes); <b>decimales</b> (intro); ángulos y áreas; estadística básica.</li>
   <li><b>Ciencias naturales:</b> materia y energía; cadenas alimenticias; aparatos del cuerpo; <b>método científico</b>.</li>
-  <li><b>Sociales:</b> regiones y economía de Colombia; historia nacional; organización del Estado; cultura y diversidad.</li>
+  <li><b>Sociales:</b> regiones y economía de Colombia; historia nacional; organización del Estado; cultura.</li>
   <li><b>Inglés:</b> presente simple, descripciones, lectura corta.</li>
 </ul>
 </div>
@@ -168,54 +211,108 @@
 <h3>5º <span class="edad">~10–11 años</span></h3>
 <ul>
   <li><b>Lenguaje:</b> producir textos <b>argumentativos y expositivos</b>; análisis literario básico; ortografía avanzada; exponer con sustento.</li>
-  <li><b>Matemáticas:</b> operar con <b>fracciones y decimales</b>; <b>porcentajes</b> y proporcionalidad (intro); área y volumen; probabilidad y estadística; <b>resolución de problemas</b>.</li>
-  <li><b>Ciencias naturales:</b> sistemas del cuerpo; energía; medio ambiente; universo; método científico aplicado a proyectos.</li>
+  <li><b>Matemáticas (CPA):</b> operar con <b>fracciones y decimales</b>; <b>porcentajes</b> y proporcionalidad (intro); área y volumen; probabilidad y estadística; <b>resolución de problemas</b>.</li>
+  <li><b>Ciencias naturales:</b> sistemas del cuerpo; energía; medio ambiente; universo; método científico en proyectos.</li>
   <li><b>Sociales:</b> historia de Colombia y América; geografía; economía; <b>Constitución, democracia y derechos humanos</b>.</li>
   <li><b>Inglés:</b> pasado simple, textos cortos, conversación básica.</li>
 </ul>
-<p class="muted">Cierre de primaria: prepara la transición a bachillerato. En muchos colegios hay <b>Prueba Saber 5º</b> — útil como referencia de nivel.</p>
+<p class="muted">Cierre de primaria: prepara la transición a bachillerato. La <b>Prueba Saber 5º</b> sirve de referencia de nivel.</p>
 </div>
 
-<!-- ============ 5. RECURSOS ============ -->
-<h2 id="recursos">5. Recursos gratis de internet</h2>
+<!-- ============ 6. CRONOGRAMA ============ -->
+<h2 id="cronograma">6. Cronograma semanal</h2>
+<p>La educación <b>uno a uno rinde más por hora</b> que un aula de 30 niños: no hace falta "colegio de 6 horas". Mejor <b>poco, constante y bien</b>.</p>
+
+<div class="card">
+<h3>Duración orientativa por edad</h3>
+<table>
+  <tr><th>Grados</th><th>Jornada/día</th><th>Bloques</th></tr>
+  <tr><td>1º–2º (6–7 años)</td><td>~2 a 2½ h</td><td>cortos, de <b>15–25 min</b> (su atención es corta)</td></tr>
+  <tr><td>3º–5º (8–11 años)</td><td>~3 a 4 h</td><td>de <b>30–45 min</b></td></tr>
+</table>
+<p class="muted">Son orientativas, no una regla. Ajusta al ritmo del niño.</p>
+</div>
+
+<div class="card">
+<h3>Los "no negociables" de cada día</h3>
+<ul>
+  <li>⏱️ <b>Arranca con 10 min de repaso</b> (práctica de recuperación): "¿qué aprendimos ayer / la semana pasada?".</li>
+  <li>📖 <b>Lectura diaria</b> (20–30 min) — el hábito más rentable.</li>
+  <li>🔢 <b>Matemáticas diaria</b> (con material, método CPA).</li>
+  <li>🏃 <b>Movimiento / aire libre</b> todos los días.</li>
+</ul>
+<p>Lo demás (Ciencias, Sociales, Inglés, Arte, Tecnología, Ed. Física) <b>rota</b> a lo largo de la semana — no tiene que ser todos los días.</p>
+</div>
+
+<div class="card">
+<h3>Semana ejemplo (adaptable)</h3>
+<table>
+  <tr><th>Franja</th><th>Lun</th><th>Mar</th><th>Mié</th><th>Jue</th><th>Vie</th></tr>
+  <tr><td><b>Inicio · 10′</b><br><span class="muted">repaso (retrieval)</span></td><td colspan="5" style="text-align:center">Preguntas rápidas de lo aprendido (incluye algo de días/semanas atrás = repaso espaciado)</td></tr>
+  <tr><td><b>Bloque A</b> · Matemáticas (CPA)</td><td>Mates</td><td>Mates</td><td>Mates</td><td>Mates</td><td>Reto + repaso espaciado</td></tr>
+  <tr><td><b>Lectura diaria</b> · 20–30′</td><td>Lectura</td><td>Lectura</td><td>Lectura</td><td>Lectura</td><td>Lectura</td></tr>
+  <tr><td><b>Bloque B</b> · Lenguaje/escritura</td><td>Escritura</td><td>Lenguaje</td><td>Escritura</td><td>Lenguaje</td><td><b>Proyecto</b> (DBA)</td></tr>
+  <tr><td><b>Bloque C</b> · área rotativa</td><td>Ciencias</td><td>Sociales</td><td>Ciencias</td><td>Sociales</td><td><b>Proyecto</b> (DBA)</td></tr>
+  <tr><td><b>Bloque D</b> · corto</td><td>Inglés</td><td>Arte</td><td>Inglés</td><td>Ed. física</td><td>Juego guiado / <b>salida social</b></td></tr>
+</table>
+<p class="muted">En 1º–2º usa menos bloques y más cortos, con más juego guiado. El <b>viernes de proyecto</b> integra áreas y cierra con evaluación formativa. Reserva un espacio semanal para <b>socializar</b> (grupo, deporte, co-op de homeschool).</p>
+</div>
+
+<div class="tip">
+<b>👨‍👩‍👧 Homeschool sin aislar (la crítica #1, y la más prevenible):</b> mantén una <b>rutina estable</b>, busca <b>grupos o cooperativas de educación en casa (co-ops)</b>, deporte y actividades, y combina lo académico con arte y aire libre. La evidencia sobre homeschool es favorable pero metodológicamente limitada (muestras autoseleccionadas): la clave práctica es <b>estructura + socialización</b>.
+</div>
+
+<!-- ============ 7. RECURSOS ============ -->
+<h2 id="recursos">7. Recursos gratis de internet</h2>
 <div class="card">
 <table>
   <tr><th>Recurso</th><th>Para qué</th></tr>
   <tr><td><a href="https://colombiaaprende.edu.co/" target="_blank">Colombia Aprende</a> (MEN)</td><td><b>Oficial.</b> DBA por grado y área, contenidos y guías. La referencia base de tu plan.</td></tr>
-  <tr><td><a href="https://es.khanacademy.org/" target="_blank">Khan Academy</a></td><td>Matemáticas (y más) gratis, por grados, con ejercicios y seguimiento. En español.</td></tr>
+  <tr><td><a href="https://es.khanacademy.org/" target="_blank">Khan Academy</a></td><td>Matemáticas (y más) gratis, por grados, con ejercicios y <b>avance por dominio</b> (encaja con CPA/mastery).</td></tr>
   <tr><td><a href="https://www.mundoprimaria.com/" target="_blank">Mundo Primaria</a></td><td>Juegos, fichas y ejercicios de primaria por curso y materia.</td></tr>
-  <tr><td><a href="https://www.cerebriti.com/" target="_blank">Cerebriti</a> / <a href="https://es.educaplay.com/" target="_blank">Educaplay</a></td><td>Juegos educativos para repasar jugando.</td></tr>
+  <tr><td><a href="https://www.cerebriti.com/" target="_blank">Cerebriti</a> / <a href="https://es.educaplay.com/" target="_blank">Educaplay</a></td><td>Juegos educativos para repasar jugando (útil para práctica de recuperación).</td></tr>
   <tr><td><a href="https://learnenglishkids.britishcouncil.org/" target="_blank">British Council – LearnEnglish Kids</a></td><td>Inglés para niños: juegos, canciones, cuentos. Gratis.</td></tr>
   <tr><td>YouTube: <b>Smile and Learn</b>, <b>Happy Learning Español</b></td><td>Videos cortos por tema (ciencias, mates, lenguaje) en español.</td></tr>
   <tr><td><a href="https://www.icfes.gov.co/" target="_blank">ICFES</a> (cuadernillos Saber)</td><td>Pruebas Saber de referencia para medir nivel y preparar la validación.</td></tr>
 </table>
-<p class="muted">Los enlaces y nombres pueden cambiar con el tiempo. Hay opciones de pago muy buenas (p. ej. Smartick para matemáticas), pero este plan prioriza lo gratuito.</p>
+<p class="muted">Los enlaces y nombres pueden cambiar. Hay opciones de pago buenas (p. ej. Smartick en matemáticas), pero este plan prioriza lo gratuito.</p>
 </div>
 
-<!-- ============ 6. PREP CERTIFICACION ============ -->
-<h2 id="prep">6. Cómo prepararlo para la certificación / validación</h2>
+<!-- ============ 8. PREP CERTIFICACION ============ -->
+<h2 id="prep">8. Cómo prepararlo para la certificación / validación</h2>
 <div class="card">
 <ul>
   <li><b>Enseña con el DBA al lado.</b> Si cubres los DBA del grado, cubres justo lo que el colegio evaluará. Es tu "temario".</li>
-  <li><b>Portafolio de evidencias.</b> Guarda por grado: cuadernos, trabajos, proyectos, lista de libros leídos, fotos de experimentos. Es tu respaldo del proceso.</li>
-  <li><b>Evalúa en casa cada periodo.</b> Pequeñas pruebas y proyectos; así no hay sorpresas en la validación y detectas vacíos a tiempo.</li>
-  <li><b>Simulacros con pruebas Saber.</b> Los cuadernillos del ICFES muestran el tipo de pregunta y el nivel esperado.</li>
-  <li><b>Entrena la oralidad.</b> Que explique y sustente lo que sabe; muchas validaciones incluyen actividades donde debe demostrarlo.</li>
-  <li><b>Confirma el procedimiento ANTES.</b> Llama a tu Secretaría de Educación: qué colegio valida, en qué fechas, qué evalúan y qué papeles piden. El trámite varía por ciudad.</li>
-  <li><b>No descuides lo socioemocional.</b> Busca que socialice (deporte, grupos, actividades) — es la crítica más común a la educación en casa y lo más fácil de prevenir.</li>
+  <li><b>Portafolio de evidencias.</b> Guarda por grado: cuadernos, trabajos, proyectos, libros leídos, fotos de experimentos.</li>
+  <li><b>Evalúa en casa cada periodo</b> con <b>práctica de recuperación</b> (mini-pruebas), no releyendo: así detectas vacíos a tiempo y el niño llega entrenado.</li>
+  <li><b>Simulacros con pruebas Saber</b> (cuadernillos ICFES): muestran el tipo de pregunta y el nivel esperado.</li>
+  <li><b>Entrena la oralidad.</b> Que explique y sustente lo que sabe; muchas validaciones piden demostrarlo.</li>
+  <li><b>Feedback correctivo y específico</b>, no solo "bien/mal": dile exactamente qué ajustar.</li>
+  <li><b>Confirma el procedimiento ANTES.</b> Llama a tu Secretaría de Educación: qué colegio valida, fechas, qué evalúan, qué papeles piden. Varía por ciudad.</li>
+  <li><b>No descuides lo socioemocional</b> ni la socialización — lo más fácil de prevenir y lo más criticado del homeschool.</li>
 </ul>
 </div>
 
 <!-- ============ FUENTES ============ -->
 <h2 id="fuentes">Fuentes</h2>
 <div class="card">
+<p><b>Normativa (Colombia):</b></p>
 <ul>
-  <li>Decreto 1075 de 2015 — <a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77913" target="_blank">Gestor Normativo (Función Pública)</a> · <a href="https://www.cancilleria.gov.co/normograma/compilacion/docs/decreto_1075_2015.htm" target="_blank">Compilación Cancillería</a></li>
-  <li>Ley 115 de 1994, Art. 23 (áreas obligatorias) — <a href="https://www.mineducacion.gov.co/normatividad/1753/articles-353122_archivo_pdf_consulta_Areas_obligatorias_y_fundamentales.pdf" target="_blank">MEN</a> · <a href="https://normograma.icfes.gov.co/docs/pdf/ley_0115_1994.pdf" target="_blank">Texto Ley 115</a></li>
-  <li>Validación / educación en casa (análisis) — <a href="https://www.ambitojuridico.com/noticias/general/constitucional-y-derechos-humanos/aunque-la-educacion-en-casa-no-esta-regulada-en" target="_blank">Ámbito Jurídico: "la educación en casa no está regulada, pero es posible validar"</a></li>
-  <li>Derechos Básicos de Aprendizaje (DBA) — <a href="https://colombiaaprende.edu.co/contenidos/coleccion/derechos-basicos-de-aprendizaje" target="_blank">Colombia Aprende (MEN)</a></li>
+  <li>Decreto 1075 de 2015 — <a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=77913" target="_blank">Gestor Normativo</a> · <a href="https://www.cancilleria.gov.co/normograma/compilacion/docs/decreto_1075_2015.htm" target="_blank">Compilación Cancillería</a></li>
+  <li>Ley 115 de 1994, Art. 23 — <a href="https://www.mineducacion.gov.co/normatividad/1753/articles-353122_archivo_pdf_consulta_Areas_obligatorias_y_fundamentales.pdf" target="_blank">MEN</a></li>
+  <li>Educación en casa y validación — <a href="https://www.ambitojuridico.com/noticias/general/constitucional-y-derechos-humanos/aunque-la-educacion-en-casa-no-esta-regulada-en" target="_blank">Ámbito Jurídico</a></li>
+  <li>Currículo (DBA) — <a href="https://colombiaaprende.edu.co/contenidos/coleccion/derechos-basicos-de-aprendizaje" target="_blank">Colombia Aprende (MEN)</a></li>
 </ul>
-<p class="muted">Documento personal de Jaime. La parte normativa se verificó contra fuentes oficiales; aun así, <b>confirma el procedimiento vigente con tu Secretaría de Educación</b> antes de iniciar, porque cambia por ciudad y en el tiempo.</p>
+<p><b>Evidencia pedagógica (validación de los métodos):</b></p>
+<ul>
+  <li>Ciencia de la lectura / fónica — <a href="https://www.edweek.org/ew/issues/how-do-kids-learn-to-read.html" target="_blank">EdWeek</a> · (contrapunto académico) <a href="https://link.springer.com/article/10.1007/s10648-019-09515-y" target="_blank">Bowers, 2020</a></li>
+  <li>Matemáticas Concreto-Pictórico-Abstracto (Singapur) — <a href="https://math.nie.edu.sg/ame/matheduc/tme/tmeV16_1/TME16_1.pdf" target="_blank">The Mathematics Educator (NIE)</a></li>
+  <li>Práctica de recuperación y repaso espaciado — <a href="https://www.nature.com/articles/s44159-022-00089-1" target="_blank">Carpenter et al., 2022 (Nature Reviews Psychology)</a></li>
+  <li>Retroalimentación efectiva — <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6987456/" target="_blank">Wisniewski, Zierer &amp; Hattie, 2020</a></li>
+  <li>Juego guiado (primera infancia) — <a href="https://www.cam.ac.uk/research/news/learning-through-guided-play-can-be-as-effective-as-adult-led-instruction" target="_blank">Universidad de Cambridge (PEDAL)</a></li>
+  <li>Educación en casa (consideraciones) — <a href="https://www.apa.org/topics/schools-classrooms/homeschooling-considerations" target="_blank">APA</a></li>
+</ul>
+<p class="muted">Documento personal de Jaime. Lo normativo se verificó contra fuentes oficiales y los métodos contra investigación educativa; aun así, <b>confirma el procedimiento de validación con tu Secretaría de Educación</b> antes de iniciar.</p>
 </div>
 
 </body>
